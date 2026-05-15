@@ -1,0 +1,38 @@
+export const FLAGS = [
+    {
+        id: "f_01",
+        user: "Rohit Patel",
+        reason: "Duplicate receipts",
+        receipts: 4,
+        status: "open",
+        riskScore: "high",
+        indicators: ["Duplicate receipt image submissions", "Same store visited 3x in 2 hours"],
+    },
+    {
+        id: "f_02",
+        user: "Anonymous-4931",
+        reason: "Unusual volume",
+        receipts: 22,
+        status: "investigating",
+        riskScore: "high",
+        indicators: ["Unusually high number of daily receipts scanned", "Redeeming rewards immediately after earning"],
+    },
+    {
+        id: "f_03",
+        user: "Meera Shah",
+        reason: "Altered image",
+        receipts: 1,
+        status: "open",
+        riskScore: "medium",
+        indicators: ["Suspicious OCR anomalies (edited receipts)"],
+    },
+    {
+        id: "f_04",
+        user: "Raj Kumar",
+        reason: "Multiple devices",
+        receipts: 8,
+        status: "investigating",
+        riskScore: "medium",
+        indicators: ["Multiple accounts from same device", "High-value receipts inconsistent with history"],
+    },
+]
